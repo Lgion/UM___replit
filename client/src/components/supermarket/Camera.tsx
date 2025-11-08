@@ -8,19 +8,23 @@ export function CameraController() {
   const { camera } = useThree();
   const { cartPosition, selectedGondola, setIsRotating } = useSupermarket();
   const targetRotation = useRef(0);
-  const targetPosition = useRef(new THREE.Vector3(0, 2, 5));
+  const targetPosition = useRef(new THREE.Vector3(0, 2, 18));
+  
+  useEffect(() => {
+    camera.lookAt(0, 1, 0);
+  }, [camera]);
   
   useEffect(() => {
     if (selectedGondola) {
-      targetRotation.current = THREE.MathUtils.degToRad(70);
+      targetRotation.current = THREE.MathUtils.degToRad(-70);
       targetPosition.current.set(
-        selectedGondola.position[0] + 2,
+        selectedGondola.position[0] + 2.5,
         2,
         selectedGondola.position[2]
       );
     } else {
       targetRotation.current = 0;
-      targetPosition.current.set(0, 2, cartPosition + 5);
+      targetPosition.current.set(0, 2, cartPosition + 18);
     }
   }, [selectedGondola, cartPosition]);
   
