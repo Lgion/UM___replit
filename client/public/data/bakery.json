@@ -1,0 +1,53 @@
+{
+  "category": "Bakery",
+  "subcategories": [
+    {
+      "name": "Bread",
+      "products": [
+        {
+          "id": "bread-001",
+          "name": "Whole Wheat Bread",
+          "brand": "Baker's Best",
+          "formats": [
+            { "size": "500g", "price": 2.99, "inStock": true },
+            { "size": "750g", "price": 3.99, "inStock": true }
+          ],
+          "description": "Fresh baked whole wheat bread"
+        },
+        {
+          "id": "bread-002",
+          "name": "Sourdough Loaf",
+          "brand": "Artisan Bakery",
+          "formats": [
+            { "size": "600g", "price": 5.99, "inStock": true }
+          ],
+          "description": "Traditional sourdough bread"
+        }
+      ]
+    },
+    {
+      "name": "Pastries",
+      "products": [
+        {
+          "id": "pastry-001",
+          "name": "Croissants",
+          "brand": "French Corner",
+          "formats": [
+            { "size": "4 pack", "price": 4.99, "inStock": true },
+            { "size": "8 pack", "price": 8.99, "inStock": false }
+          ],
+          "description": "Butter croissants"
+        },
+        {
+          "id": "pastry-002",
+          "name": "Danish Pastry",
+          "brand": "Sweet Treats",
+          "formats": [
+            { "size": "6 pack", "price": 6.99, "inStock": true }
+          ],
+          "description": "Assorted danish pastries"
+        }
+      ]
+    }
+  ]
+}

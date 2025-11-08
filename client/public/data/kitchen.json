@@ -1,0 +1,54 @@
+{
+  "category": "Kitchen",
+  "subcategories": [
+    {
+      "name": "Cooking Oil",
+      "products": [
+        {
+          "id": "oil-001",
+          "name": "Olive Oil",
+          "brand": "Mediterranean Gold",
+          "formats": [
+            { "size": "0.5 L", "price": 8.99, "inStock": true },
+            { "size": "1 L", "price": 15.99, "inStock": true }
+          ],
+          "description": "Extra virgin olive oil"
+        },
+        {
+          "id": "oil-002",
+          "name": "Vegetable Oil",
+          "brand": "CookWell",
+          "formats": [
+            { "size": "1 L", "price": 4.99, "inStock": true },
+            { "size": "2 L", "price": 8.99, "inStock": true }
+          ],
+          "description": "Pure vegetable cooking oil"
+        }
+      ]
+    },
+    {
+      "name": "Spices",
+      "products": [
+        {
+          "id": "spice-001",
+          "name": "Black Pepper",
+          "brand": "Spice Master",
+          "formats": [
+            { "size": "50g", "price": 3.99, "inStock": true },
+            { "size": "100g", "price": 6.99, "inStock": true }
+          ],
+          "description": "Ground black pepper"
+        },
+        {
+          "id": "spice-002",
+          "name": "Paprika",
+          "brand": "Flavor House",
+          "formats": [
+            { "size": "50g", "price": 4.49, "inStock": true }
+          ],
+          "description": "Sweet paprika powder"
+        }
+      ]
+    }
+  ]
+}

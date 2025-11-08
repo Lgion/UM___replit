@@ -1,0 +1,55 @@
+{
+  "category": "Meat",
+  "subcategories": [
+    {
+      "name": "Beef",
+      "products": [
+        {
+          "id": "beef-001",
+          "name": "Premium Beef Steak",
+          "brand": "Prime Cuts",
+          "formats": [
+            { "size": "0.5 kg", "price": 12.99, "inStock": true },
+            { "size": "1 kg", "price": 24.99, "inStock": true }
+          ],
+          "description": "Premium quality grass-fed beef steak"
+        },
+        {
+          "id": "beef-002",
+          "name": "Ground Beef",
+          "brand": "Fresh Valley",
+          "formats": [
+            { "size": "0.5 kg", "price": 6.99, "inStock": true },
+            { "size": "1 kg", "price": 12.99, "inStock": false }
+          ],
+          "description": "Lean ground beef, perfect for burgers"
+        }
+      ]
+    },
+    {
+      "name": "Chicken",
+      "products": [
+        {
+          "id": "chicken-001",
+          "name": "Whole Chicken",
+          "brand": "Farm Fresh",
+          "formats": [
+            { "size": "1.5 kg", "price": 8.99, "inStock": true },
+            { "size": "2 kg", "price": 11.99, "inStock": true }
+          ],
+          "description": "Free-range whole chicken"
+        },
+        {
+          "id": "chicken-002",
+          "name": "Chicken Breast",
+          "brand": "Organic Choice",
+          "formats": [
+            { "size": "0.5 kg", "price": 7.99, "inStock": true },
+            { "size": "1 kg", "price": 14.99, "inStock": true }
+          ],
+          "description": "Skinless chicken breast fillets"
+        }
+      ]
+    }
+  ]
+}

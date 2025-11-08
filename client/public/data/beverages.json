@@ -1,0 +1,55 @@
+{
+  "category": "Beverages",
+  "subcategories": [
+    {
+      "name": "Soft Drinks",
+      "products": [
+        {
+          "id": "soda-001",
+          "name": "Cola Classic",
+          "brand": "RefreshCo",
+          "formats": [
+            { "size": "0.5 L", "price": 1.99, "inStock": true },
+            { "size": "1.5 L", "price": 3.99, "inStock": true },
+            { "size": "2 L", "price": 4.99, "inStock": true }
+          ],
+          "description": "Classic cola flavor"
+        },
+        {
+          "id": "soda-002",
+          "name": "Lemon Soda",
+          "brand": "Citrus Burst",
+          "formats": [
+            { "size": "0.5 L", "price": 1.79, "inStock": true },
+            { "size": "1.5 L", "price": 3.49, "inStock": false }
+          ],
+          "description": "Refreshing lemon soda"
+        }
+      ]
+    },
+    {
+      "name": "Juices",
+      "products": [
+        {
+          "id": "juice-001",
+          "name": "Orange Juice",
+          "brand": "Pure Squeeze",
+          "formats": [
+            { "size": "1 L", "price": 4.99, "inStock": true },
+            { "size": "2 L", "price": 8.99, "inStock": true }
+          ],
+          "description": "100% pure orange juice"
+        },
+        {
+          "id": "juice-002",
+          "name": "Apple Juice",
+          "brand": "Orchard Fresh",
+          "formats": [
+            { "size": "1 L", "price": 4.49, "inStock": true }
+          ],
+          "description": "Fresh pressed apple juice"
+        }
+      ]
+    }
+  ]
+}

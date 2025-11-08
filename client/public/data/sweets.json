@@ -1,0 +1,54 @@
+{
+  "category": "Sweets",
+  "subcategories": [
+    {
+      "name": "Chocolate",
+      "products": [
+        {
+          "id": "choc-001",
+          "name": "Milk Chocolate Bar",
+          "brand": "ChocoDelight",
+          "formats": [
+            { "size": "100g", "price": 2.99, "inStock": true },
+            { "size": "200g", "price": 5.49, "inStock": true }
+          ],
+          "description": "Creamy milk chocolate"
+        },
+        {
+          "id": "choc-002",
+          "name": "Dark Chocolate",
+          "brand": "Cacao Pure",
+          "formats": [
+            { "size": "100g", "price": 3.49, "inStock": true },
+            { "size": "200g", "price": 6.49, "inStock": false }
+          ],
+          "description": "70% dark chocolate"
+        }
+      ]
+    },
+    {
+      "name": "Candy",
+      "products": [
+        {
+          "id": "candy-001",
+          "name": "Gummy Bears",
+          "brand": "SweetBite",
+          "formats": [
+            { "size": "200g", "price": 2.49, "inStock": true },
+            { "size": "500g", "price": 5.99, "inStock": true }
+          ],
+          "description": "Assorted fruit gummy bears"
+        },
+        {
+          "id": "candy-002",
+          "name": "Hard Candies",
+          "brand": "Classic Sweets",
+          "formats": [
+            { "size": "250g", "price": 3.49, "inStock": true }
+          ],
+          "description": "Mixed fruit hard candies"
+        }
+      ]
+    }
+  ]
+}
